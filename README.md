@@ -5,7 +5,7 @@
 ![Architecture](architecture.png)
 
 
-![Architecture](PricingCalculatorL1Launch.png)![Architecture](PricingCalculatorL2Scale.png)
+![Architecture](PricingCalculator,L1Launch.png)![Architecture](PricingCalculator,L2Scale.png)
 
 
 ![Architecture](Well-Architected1.png)![Architecture](Well-Architectedbefore2.png)
