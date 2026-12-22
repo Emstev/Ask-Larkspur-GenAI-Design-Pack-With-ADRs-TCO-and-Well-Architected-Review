@@ -5,11 +5,22 @@
 ![Architecture](architecture.png)
 
 
-![Architecture](architecture.png)    ![Architecture](architecture.png)
+![Architecture](PricingCalculatorL1Launch.png)![Architecture](PricingCalculatorL2Scale.png)
 
 
-![Architecture](architecture.png)     ![Architecture](architecture.png)
+![Architecture](Well-Architected1.png)![Architecture](Well-Architectedbefore2.png)
 
+
+![Architecture](ADR-003.png)
+
+
+
+
+
+
+
+
+architecture.png
 
 ## The story in plain English
 
